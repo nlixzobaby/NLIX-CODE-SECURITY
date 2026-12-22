@@ -1,6 +1,6 @@
 # NLIX CODE SECURITY
 
-รายการตรวจความปลอดภัย 27 ข้อ สำหรับคนที่ทำแอปหรือเว็บด้วย AI ส่งให้ AI ใช้ได้เลย ไม่ต้องติดตั้งโปรแกรม
+รายการตรวจความปลอดภัย 40 ข้อ สำหรับคนที่ทำแอปหรือเว็บด้วย AI ส่งให้ AI ใช้ได้เลย ไม่ต้องติดตั้งโปรแกรม
 
 [English below](#english)
 
@@ -30,7 +30,7 @@
 
 ## English
 
-27 security checks for people who build apps with AI. Plain text, nothing to install.
+40 security checks for people who build apps with AI. Plain text, nothing to install.
 
 1. **One check before launch:** copy the box in [PROMPT_EN.md](PROMPT_EN.md) into the AI tool that has your project open.
 2. **Every time code is written:** put [AGENTS.md](AGENTS.md), or [CLAUDE.md](CLAUDE.md) for Claude Code, in the root of your project. If the file exists, add the text to its end.
@@ -40,9 +40,9 @@ Back up first, keep keys out of the chat, and test only your own systems. This l
 
 ## เครดิต / Credits
 
-แนวคิดรายการ 27 ข้อมาจาก[คลิปของ punim.ai](https://www.instagram.com/reel/DhFE1W3jgsD/) คำอธิบาย กฎ และคำสั่งในนี้เขียนขึ้นใหม่โดย NLIX โครงการนี้ไม่ได้เป็นของ punim.ai และไม่ได้รับการรับรองจาก punim.ai
+แนวคิดของ 27 ข้อแรกมาจาก[คลิปของ punim.ai](https://www.instagram.com/reel/DhFE1W3jgsD/) ข้อ 28 ถึง 40 เพิ่มโดย NLIX คำอธิบาย กฎ และคำสั่งในนี้เขียนขึ้นใหม่โดย NLIX โครงการนี้ไม่ได้เป็นของ punim.ai และไม่ได้รับการรับรองจาก punim.ai
 
-The list of 27 topics was inspired by a reel by punim.ai. The rules, prompts and explanations here were written by NLIX. Not affiliated with or endorsed by punim.ai.
+The first 27 topics were inspired by a reel by punim.ai; NLIX added 28 to 40. The rules, prompts and explanations here were written by NLIX. Not affiliated with or endorsed by punim.ai.
 
 ## สัญญาอนุญาต / License
 

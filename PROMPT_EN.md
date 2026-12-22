@@ -13,7 +13,7 @@ Rules for you:
 - If you cannot check something, say so. Do not guess, and do not promise 100% security.
 
 First read the project and tell me in a few lines what it is and where the risks are.
-Then check these 27 points:
+Then check these 40 points:
 1. Sign-in is checked on the server for every private route
 2. Passwords are stored as salted hashes (Argon2id, scrypt or bcrypt)
 3. The admin right is checked on the server on every call
@@ -41,9 +41,22 @@ Then check these 27 points:
 25. Unused packages are removed
 26. The whole system is reviewed, not only single files
 27. Every fix is tested by trying the attack
+28. User text cannot build shell commands, file paths or templates, and unsafe deserialization is not used
+29. The server refuses internal addresses when it opens a link from a user (SSRF)
+30. Users cannot set or read hidden fields such as role or price
+31. One-time actions stay one-time when sent many times at once
+32. Redirect addresses are limited, and outside sign-in (OAuth) checks state and uses PKCE
+33. Two-step sign-in is on for admins and for my code, hosting, domain and payment accounts
+34. Request size, page size and running time have limits
+35. Text the app's AI reads cannot make it break rules, and its risky actions need approval
+36. AI use has cost limits, and no secrets are sent to the AI provider
+37. New packages are real and intended, versions are locked, and build systems keep secrets safe
+38. Databases and file storage are not public, and accounts have the least rights needed
+39. Only needed personal data is kept, protected, and can be deleted
+40. A backup restore has been tried, alerts reach someone, and there is a plan for a leak
 
 Show me what you found, most dangerous first. Then fix the safe ones, test each fix, and run the
-project's own tests. End with a table of the 27 points: passed, fixed, needs me, not relevant or
+project's own tests. End with a table of the 40 points: passed, fixed, needs me, not relevant or
 not checked, each with one line of evidence. Then list what I must do myself, step by step.
 Use plain words.
 ```
